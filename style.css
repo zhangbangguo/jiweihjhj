@@ -1,0 +1,478 @@
+/* 主样式文件 - 中国风主题 */
+
+:root {
+    --primary-color: #c62f2f;     /* 中国红 */
+    --secondary-color: #d4a76a;   /* 金黄色 */
+    --dark-color: #333333;        /* 墨黑 */
+    --light-color: #f9f4e6;       /* 米白色 */
+    --accent-color: #3a5c40;      /* 青绿色 */
+    --text-color: #333333;        /* 文字颜色 */
+    --ink-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);  /* 水墨阴影 */
+    --paper-texture: url('images/chinese-pattern.svg'); /* 纸张纹理 */
+}
+
+@font-face {
+    font-family: 'ChineseFont';
+    src: local('SimSun'), local('宋体');
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    font-family: 'Microsoft YaHei', 'PingFang SC', sans-serif;
+    background-color: var(--light-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    background-image: url('images/chinese-pattern-large.svg'), url('images/chinese-pattern.svg');
+    background-repeat: no-repeat, repeat;
+    background-size: 300px 300px, 100px 100px;
+    background-position: right bottom, center;
+    background-blend-mode: overlay;
+}
+
+/* 顶部横幅 */
+.top-banner {
+    background-color: var(--secondary-color);
+    color: var(--dark-color);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.chinese-motto {
+    font-family: 'ChineseFont', 'SimSun', serif;
+    font-size: 1.1rem;
+    letter-spacing: 2px;
+}
+
+/* 导航栏样式 */
+.navbar {
+    background-color: var(--primary-color) !important;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+    padding: 0.8rem 0;
+    border-bottom: 4px solid var(--secondary-color);
+    position: relative;
+    overflow: hidden;
+}
+
+.navbar:before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 100%;
+    background-image: url('images/chinese-ornament.svg');
+    background-repeat: no-repeat;
+    background-position: right top;
+    background-size: 100px 100px;
+    opacity: 0.1;
+    pointer-events: none;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: white !important;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.nav-link {
+    font-weight: 500;
+    padding: 0.5rem 1rem !important;
+    transition: all 0.3s ease;
+    color: rgba(255, 255, 255, 0.9) !important;
+}
+
+.nav-link:hover {
+    color: var(--secondary-color) !important;
+}
+
+.nav-link.active {
+    color: var(--secondary-color) !important;
+    font-weight: 600;
+}
+
+/* 主要内容区域 */
+.main-content {
+    padding: 2rem 0;
+    min-height: calc(100vh - 200px);
+}
+
+/* 中国风边框 */
+.chinese-border {
+    border: 2px solid var(--secondary-color);
+    border-radius: 10px;
+    background: linear-gradient(white, white) padding-box,
+                repeating-linear-gradient(45deg, var(--secondary-color) 0, var(--secondary-color) 5px, transparent 0, transparent 10px) border-box;
+    position: relative;
+    background-image: url('images/chinese-border.svg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 100% 100%;
+    padding: 15px;
+}
+
+/* 中国风标题 */
+.chinese-heading {
+    font-family: 'ChineseFont', 'SimSun', serif;
+    color: var(--primary-color);
+    font-weight: bold;
+    letter-spacing: 2px;
+    position: relative;
+    display: inline-block;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+    padding: 0 15px;
+}
+
+.chinese-heading:before,
+.chinese-heading:after {
+    content: "❖";
+    color: var(--secondary-color);
+    position: relative;
+    top: -2px;
+    margin: 0 10px;
+}
+
+/* 中国风分隔线 */
+.chinese-divider {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin: 20px 0;
+    background-image: url('images/chinese-divider.svg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 100% 20px;
+    height: 30px;
+}
+
+.chinese-divider span {
+    flex: 1;
+    border-bottom: 1px solid var(--secondary-color);
+}
+
+.chinese-divider i {
+    padding: 0 10px;
+    color: var(--primary-color);
+    font-size: 1.5rem;
+}
+
+.chinese-hr {
+    border-top: 1px solid var(--secondary-color);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    height: 2px;
+    background-image: url('images/cloud-pattern.svg');
+    background-repeat: repeat-x;
+    background-position: center;
+}
+
+/* 服务介绍文字 */
+.service-intro {
+    font-size: 1.2rem;
+    color: var(--accent-color);
+    font-weight: 500;
+}
+
+/* 服务卡片 */
+.service-card {
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    margin-bottom: 1.5rem;
+    background-color: #fff;
+    border-top: 3px solid var(--primary-color);
+    overflow: hidden;
+    position: relative;
+    background-image: url('images/chinese-ornament.svg'), url('images/chinese-pattern.svg');
+    background-repeat: no-repeat, no-repeat;
+    background-position: right bottom, center;
+    background-size: 80px 80px, 200px 200px;
+    background-blend-mode: overlay;
+    background-opacity: 0.05;
+}
+
+.service-card:before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--primary-color), var(--secondary-color), var(--primary-color));
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.service-card .card-header {
+    background-color: var(--primary-color);
+    color: white;
+    font-weight: 600;
+    border-radius: 0 !important;
+    padding: 1.5rem;
+    border-bottom: 2px solid var(--secondary-color);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.service-card .card-header:after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--secondary-color), transparent);
+}
+
+.service-icon {
+    font-size: 2.5rem;
+    color: white;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+/* 卡片样式 */
+.card {
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    margin-bottom: 1.5rem;
+    background-color: #fff;
+    border-top: 3px solid var(--primary-color);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.card-header {
+    background-color: var(--primary-color);
+    color: white;
+    font-weight: 600;
+    border-radius: 8px 8px 0 0 !important;
+    padding: 1rem 1.5rem;
+    border-bottom: 2px solid var(--secondary-color);
+}
+
+/* 按钮样式 */
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    padding: 0.5rem 1.5rem;
+    font-weight: 500;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    border: 1px solid var(--secondary-color);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.btn-primary:before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: all 0.6s ease;
+}
+
+.btn-primary:hover {
+    background-color: #a52a2a;
+    border-color: var(--secondary-color);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.btn-primary:hover:before {
+    left: 100%;
+}
+
+.btn-success {
+    background-color: var(--accent-color);
+    border-color: var(--accent-color);
+    border: 1px solid var(--secondary-color);
+}
+
+.btn-danger {
+    background-color: #e74c3c;
+    border-color: #e74c3c;
+    border: 1px solid var(--secondary-color);
+}
+
+/* 表单样式 */
+.form-control, .form-select {
+    padding: 0.75rem 1rem;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+    transition: all 0.3s ease;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-left: 3px solid var(--primary-color);
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: var(--secondary-color);
+    box-shadow: 0 0 0 0.25rem rgba(212, 167, 106, 0.25);
+    border-left: 3px solid var(--secondary-color);
+}
+
+.form-label {
+    color: var(--primary-color);
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+    position: relative;
+}
+
+.form-group:after {
+    content: "";
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--secondary-color), transparent);
+    opacity: 0.3;
+}
+
+/* 页脚样式 */
+.footer {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 2rem 0;
+    margin-top: 3rem;
+    border-top: 4px solid var(--secondary-color);
+    position: relative;
+    background-image: url('images/chinese-ornament.svg'), url('images/cloud-pattern.svg');
+    background-repeat: no-repeat, repeat-x;
+    background-position: left top, bottom;
+    background-size: 100px 100px, 100px 50px;
+    background-blend-mode: overlay;
+    opacity: 0.8;
+}
+
+.footer-pattern {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 10px;
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="20" height="10" opacity="0.3"><path d="M0,0 L10,10 L20,0 Z" fill="%23d4a76a"/></svg>');
+    background-repeat: repeat-x;
+}
+
+.footer h5 {
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: var(--secondary-color);
+    font-family: 'ChineseFont', 'SimSun', serif;
+    letter-spacing: 1px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.footer p {
+    margin-bottom: 0.5rem;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.footer i {
+    color: var(--secondary-color);
+}
+
+/* 表格样式 */
+.table {
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: #fff;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    border: 1px solid var(--secondary-color);
+}
+
+.table thead th {
+    background-color: var(--primary-color);
+    color: white;
+    font-weight: 500;
+    border-bottom: 2px solid var(--secondary-color);
+    padding: 1rem;
+    text-align: center;
+    font-family: 'ChineseFont', 'SimSun', serif;
+    letter-spacing: 1px;
+}
+
+.table tbody tr:nth-child(even) {
+    background-color: rgba(212, 167, 106, 0.05);
+}
+
+.table tbody tr:hover {
+    background-color: rgba(212, 167, 106, 0.1);
+}
+
+.table td {
+    padding: 0.75rem 1rem;
+    vertical-align: middle;
+    border-bottom: 1px solid rgba(212, 167, 106, 0.2);
+}
+
+/* 首页特殊样式 */
+.jumbotron {
+    background-color: rgba(255, 255, 255, 0.8);
+    border-left: 5px solid var(--primary-color);
+    border-radius: 0 8px 8px 0 !important;
+}
+
+/* 中国风动画效果 */
+@keyframes chinese-fade-in {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes chinese-border-glow {
+    0% {
+        box-shadow: 0 0 5px rgba(198, 47, 47, 0.3);
+    }
+    50% {
+        box-shadow: 0 0 15px rgba(198, 47, 47, 0.5);
+    }
+    100% {
+        box-shadow: 0 0 5px rgba(198, 47, 47, 0.3);
+    }
+}
+
+.fade-in-element {
+    animation: chinese-fade-in 1s ease-out forwards;
+}
+
+.glow-element {
+    animation: chinese-border-glow 3s infinite;
+}
+
+/* 响应式调整 */
+@media (max-width: 768px) {
+    .navbar-brand {
+        font-size: 1.2rem;
+    }
+    
+    .card {
+        margin-bottom: 1rem;
+    }
+    
+    .chinese-motto {
+        font-size: 0.9rem;
+    }
+}

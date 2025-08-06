@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>维修登记 - 计算机维护服务队</title>
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+</head>
+<body>
+    <header>
+        <div class="top-banner">
+            <div class="container py-2 text-center">
+                <span class="chinese-motto">精益求精 · 用心服务</span>
+            </div>
+        </div>
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <i class="bi bi-tools me-2"></i>计算机维护服务队
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html"><i class="bi bi-house-door me-1"></i>首页</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="repair.html"><i class="bi bi-wrench-adjustable me-1"></i>维修登记</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="appointment.html"><i class="bi bi-calendar-check me-1"></i>预约登记</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="records.html"><i class="bi bi-search me-1"></i>记录查询</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container my-5 main-content">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="card">
+                    <div class="card-header">
+                        <h3 class="mb-0">维修登记表</h3>
+                    </div>
+                    <div class="card-body">
+                        <form id="repairForm">
+                            <div class="mb-3">
+                                <label for="studentId" class="form-label">学号</label>
+                                <input type="text" class="form-control" id="studentId" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="name" class="form-label">姓名</label>
+                                <input type="text" class="form-control" id="name" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="phone" class="form-label">联系电话</label>
+                                <input type="tel" class="form-control" id="phone" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="college" class="form-label">学院</label>
+                                <input type="text" class="form-control" id="college" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="majorClass" class="form-label">专业班级</label>
+                                <input type="text" class="form-control" id="majorClass" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="deviceType" class="form-label">设备类型</label>
+                                <select class="form-select" id="deviceType" required>
+                                    <option value="">请选择设备类型</option>
+                                    <option value="laptop">笔记本电脑</option>
+                                    <option value="desktop">台式电脑</option>
+                                    <option value="tablet">平板电脑</option>
+                                    <option value="phone">手机</option>
+                                    <option value="other">其他设备</option>
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                                <label for="brand" class="form-label">品牌型号</label>
+                                <input type="text" class="form-control" id="brand" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="problem" class="form-label">故障描述</label>
+                                <textarea class="form-control" id="problem" rows="3" required></textarea>
+                            </div>
+                            <div class="mb-3">
+                                <label for="date" class="form-label">送修日期</label>
+                                <input type="date" class="form-control" id="date" required>
+                            </div>
+                            <div class="text-center">
+                                <button type="submit" class="btn btn-primary btn-lg">提交维修登记</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-pattern"></div>
+            <div class="row">
+                <div class="col-md-4">
+                    <h5><i class="bi bi-envelope-paper me-2"></i>联系我们</h5>
+                    <p><i class="bi bi-geo-alt me-2"></i>地址：兰州交通大学电子与信息工程学院</p>
+                    <p><i class="bi bi-envelope me-2"></i>邮箱：computer_service@example.com</p>
+                    <p><i class="bi bi-telephone me-2"></i>电话：0931-XXXXXXXX</p>
+                </div>
+                <div class="col-md-4 text-center">
+                    <h5><i class="bi bi-clock me-2"></i>服务时间</h5>
+                    <p><i class="bi bi-calendar-week me-2"></i>周一至周五: 9:00 - 17:00</p>
+                    <p><i class="bi bi-calendar-weekend me-2"></i>周末: 10:00 - 15:00</p>
+                    <p><i class="bi bi-exclamation-circle me-2"></i>节假日: 休息</p>
+                </div>
+                <div class="col-md-4 text-md-end">
+                    <h5><i class="bi bi-info-circle me-2"></i>关于我们</h5>
+                    <p>计算机维护服务队成立于2010年</p>
+                    <p>致力于为师生提供优质的计算机维修服务</p>
+                    <p>已累计服务超过10000人次</p>
+                </div>
+            </div>
+            <div class="chinese-divider mt-4 mb-3">
+                <span></span>
+                <i class="bi bi-laptop"></i>
+                <span></span>
+            </div>
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p class="mb-0">© 2025 兰州交通大学电子与信息工程学院计算机维护服务队</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="bootstrap.bundle.min.js"></script>
+    <script src="main.js"></script>
+    <script src="repair.js"></script>
+</body>
+</html>
